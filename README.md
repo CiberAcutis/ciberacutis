@@ -44,7 +44,6 @@ Depois de editar, envie a alteração ao GitHub. A Vercel atualiza o site automa
 
 Galeria completa: https://sites-demonstracoes.vercel.app/
 
-Odontologia, Escolinha de Esportes, Manutenção de Eletrônicos, Hotel para Cães e Gatos, Livraria, Padaria, Salão de Beleza, Barbearia e Projeto Santos.
 
 ## Contato
 
